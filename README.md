@@ -57,19 +57,13 @@ Xây dựng Hệ thống giám sát vận hành, cảnh báo an toàn & Tối ư
 * **AC 2 (Cảnh báo bám đá):** Given chỉ số K của cơ sở. When K giảm > 15% kéo dài quá 30 phút. Then hiển thị cảnh báo đỏ "Icing Risk Detected" và đề xuất xả băng trên bảng điều khiển.
 * **AC 3 (Trực quan hóa):** Given dữ liệu K trong 24 giờ. When truy cập màn hình giám sát. Then vẽ biểu đồ đường xu hướng 24 giờ, làm nổi bật (highlight) khung giờ vàng (11h - 14h) để tối ưu công suất.
 
-## 3. Quy tắc nghiệp vụ & Truy xuất nguồn gốc
+## # 3. Quy tác nghiệp vụ & Truy xuất nguồn gốc
 
-* **Mã / Luồng:** **BR-01 / BR-02**
-  * **Quy tắc & Luồng dữ liệu:** Quét dữ liệu 5 phút/lần, giảm 15% K trong 30 phút là điều kiện bắt buộc để báo động bán đá.
-
-* **Mã / Luồng:** **BR-03**
-  * **Quy tắc & Luồng dữ liệu:** Mất tín hiệu cảm biến (T, P, F, E) $\rightarrow$ Gắn nhãn dữ liệu chưa hoàn thiện (**Data Incomplete**), tuyệt đối không làm sập hệ thống.
-
-* **Mã / Luồng:** **Luồng dữ liệu**
-  * **Quy tắc & Luồng dữ liệu:** **Truy xuất nguồn gốc dữ liệu:**
-    * **Đầu vào (Input):** Cảm biến (T, P, F, E tại Lớp 1)
-    * **Xử lý (Process):** Bộ công cụ BA Engine tính toán K và quét nguồn cảnh báo (Lớp 2)
-    * **Đầu ra (Output):** Biểu đồ xu hướng 24h & Cảnh báo hiển thị trên màn hình giám sát (Lớp 3).
+| Mã / Luồng | Quy tắc & Luồng dữ liệu |
+| :--- | :--- |
+| **BR-01 / BR-02** | Quét dữ liệu 5 phút/lần, giảm 15% K trong 30 phút là điều kiện bắt buộc để báo động bán đá. |
+| **BR-03** | Mất tín hiệu cảm biến ($T$, $P$, $F$, $E$) $\rightarrow$ Gắn nhãn dữ liệu chưa hoàn thiện (**Data Incomplete**), tuyệt đối không làm sập hệ thống. |
+| **Luồng dữ liệu** | **Truy xuất nguồn gốc dữ liệu:**<br>• **Đầu vào (Input):** Cảm biến ($T$, $P$, $F$, $E$ tại Lớp 1)<br>• **Xử lý (Process):** Bộ công cụ BA Engine tính toán K và quét nguồn cảnh báo (Lớp 2)<br>• **Đầu ra (Output):** Biểu đồ xu hướng 24h & Cảnh báo hiển thị trên màn hình giám sát (Lớp 3). |
 ---
 
 # BÁO ĐỘNG AN TOÀN RÒ RỈ LNG (BRD-SAF-02)
