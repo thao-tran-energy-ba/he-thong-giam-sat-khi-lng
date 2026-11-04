@@ -62,8 +62,8 @@ Xây dựng Hệ thống giám sát vận hành, cảnh báo an toàn & Tối ư
 | Mã / Luồng | Quy tắc & Luồng dữ liệu |
 | :--- | :--- |
 | **BR-01 / BR-02** | Quét dữ liệu 5 phút/lần, giảm 15% K trong 30 phút là điều kiện bắt buộc để báo động bán đá. |
-| **BR-03** | Mất tín hiệu cảm biến ($T$, $P$, $F$, $E$) $\rightarrow$ Gắn nhãn dữ liệu chưa hoàn thiện (**Data Incomplete**), tuyệt đối không làm sập hệ thống. |
-| **Luồng dữ liệu** | **Truy xuất nguồn gốc dữ liệu:**<br>• **Đầu vào (Input):** Cảm biến ($T$, $P$, $F$, $E$ tại Lớp 1)<br>• **Xử lý (Process):** Bộ công cụ BA Engine tính toán K và quét nguồn cảnh báo (Lớp 2)<br>• **Đầu ra (Output):** Biểu đồ xu hướng 24h & Cảnh báo hiển thị trên màn hình giám sát (Lớp 3). |
+| **BR-03** | Mất tín hiệu cảm biến (T, P, F, E) -> Gắn nhãn dữ liệu chưa hoàn thiện (**Data Incomplete**), tuyệt đối không làm sập hệ thống. |
+| **Luồng dữ liệu** | **Truy xuất nguồn gốc dữ liệu:**<br>• **Đầu vào (Input):** Cảm biến (T, P, F, E tại Lớp 1)<br>• **Xử lý (Process):** Bộ công cụ BA Engine tính toán K và quét nguồn cảnh báo (Lớp 2)<br>• **Đầu ra (Output):** Biểu đồ xu hướng 24h & Cảnh báo hiển thị trên màn hình giám sát (Lớp 3). |
 ---
 
 # BÁO ĐỘNG AN TOÀN RÒ RỈ LNG (BRD-SAF-02)
