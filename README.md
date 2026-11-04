@@ -61,9 +61,9 @@ Xây dựng Hệ thống giám sát vận hành, cảnh báo an toàn & Tối ư
 
 | Mã / Luồng | Quy tắc & Luồng dữ liệu |
 | :--- | :--- |
-| BR-01 / BR-02 | Quét dữ liệu 5 phút/lần, giảm 15% K trong 30 phút là điều kiện bắt buộc để báo động bám đá. |
-| BR-03 | Mất tín hiệu cảm biến (T, P, F, E) -> Gắn nhãn dữ liệu chưa hoàn thiện (Data Incomplete), tuyệt đối không làm sập hệ thống. |
-| Luồng dữ liệu | Truy xuất nguồn gốc dữ liệu:<br>• Đầu vào (Input): Cảm biến (T, P, F, E tại Lớp 1)<br>• Xử lý (Process): Bộ công cụ BA Engine tính toán K và quét ngưỡng cảnh báo (Lớp 2)<br>• Đầu ra (Output): Biểu đồ xu hướng 24h & Cảnh báo hiển thị trên màn hình giám sát (Lớp 3). |
+| **BR-01 / BR-02** | Quét dữ liệu 5 phút/lần, giảm 15% K trong 30 phút là điều kiện bắt buộc để báo động bám đá. |
+| **BR-03** | Mất tín hiệu cảm biến (T, P, F, E) -> Gắn nhãn dữ liệu chưa hoàn thiện (Data Incomplete), tuyệt đối không làm sập hệ thống. |
+| **Luồng dữ liệu** | **Truy xuất nguồn gốc dữ liệu:**<br>• **Đầu vào (Input):** Cảm biến (T, P, F, E tại Lớp 1)<br>• **Xử lý (Process):** Bộ công cụ BA Engine tính toán K và quét ngưỡng cảnh báo (Lớp 2)<br>• **Đầu ra (Output):** Biểu đồ xu hướng 24h & Cảnh báo hiển thị trên màn hình giám sát (Lớp 3). |
 ---
 
 # BÁO ĐỘNG AN TOÀN RÒ RỈ LNG (BRD-SAF-02)
@@ -82,9 +82,9 @@ Xây dựng Hệ thống giám sát vận hành, cảnh báo an toàn & Tối ư
 
 | Mã / Luồng | Quy tắc & Luồng dữ liệu |
 | :--- | :--- |
-| BR-SAF-01 / 02 | Biên độ P ⬇️ và T ⬆️ trong 3 tiếng là điều kiện bắt buộc để kích hoạt còi hú khẩn cấp. |
-| BR-SAF-03 | Chỉ có Kỹ sư vận hành chính ca mới có quyền bấm nút "Xác nhận/Acknowledge" để tắt còi báo động. |
-| Truy xuất nguồn gốc dữ liệu | Input: Cảm biến P, T đường ống (Lớp 1) -> Process: BA Engine quét độ dốc 3 tiếng (Lớp 2) -> Output: Còi hú, Đèn đỏ & Pop-up ESD (Lớp 3). |
+| **BR-SAF-01 / 02** | Biên độ P ⬇️ và T ⬆️ trong 3 tiếng là điều kiện bắt buộc để kích hoạt còi hú khẩn cấp. |
+| **BR-SAF-03** | Chỉ có Kỹ sư vận hành chính ca mới có quyền bấm nút "Xác nhận/Acknowledge" để tắt còi báo động. |
+| **ruy xuất nguồn gốc dữ liệu** | Input: Cảm biến P, T đường ống (Lớp 1) -> Process: BA Engine quét độ dốc 3 tiếng (Lớp 2) -> Output: Còi hú, Đèn đỏ & Pop-up ESD (Lớp 3). |
 ---
 
 # BÁO CÁO THẤT THOÁT THƯƠNG MẠI (BRD-FIN-03)
@@ -102,9 +102,9 @@ Xây dựng Hệ thống giám sát vận hành, cảnh báo an toàn & Tối ư
 
 | Mã / Luồng | Quy tắc & Luồng dữ liệu |
 | :--- | :--- |
-| BR-FIN-01 / 02 | Công thức quy đổi bắt buộc dựa trên Nhiệt trị (Heating Value); ngưỡng 0.5% là mốc cố định kích hoạt cảnh báo tài chính. |
-| BR-FIN-03 | Trường hợp % Loss < 0% (dữ liệu bất thường do lỗi cảm biến đo), hệ thống sẽ ghi nhận lỗi dữ liệu âm và gửi cảnh báo về bộ phận kỹ thuật/vận hành để kiểm tra lại thiết bị đo. |
-| Truy xuất nguồn gốc dữ liệu | Input: Cảm biến đo m3 lỏng & Sm3 khí (Lớp 1) -> Process: BA Engine quy đổi MMBtu & tính % Loss (Lớp 2) -> Output: Báo cáo thất thoát, hiển thị chỉ số E_Contract (HĐ), E_Actual (Thực tế), Penalty (\$) & cảnh báo Commercial Loss Alert (Lớp 3) |
+| **BR-FIN-01 / 02** | Công thức quy đổi bắt buộc dựa trên Nhiệt trị (Heating Value); ngưỡng 0.5% là mốc cố định kích hoạt cảnh báo tài chính. |
+| **BR-FIN-03** | Trường hợp % Loss < 0% (dữ liệu bất thường do lỗi cảm biến đo), hệ thống sẽ ghi nhận lỗi dữ liệu âm và gửi cảnh báo về bộ phận kỹ thuật/vận hành để kiểm tra lại thiết bị đo. |
+| **Truy xuất nguồn gốc dữ liệu** | Input: Cảm biến đo m3 lỏng & Sm3 khí (Lớp 1) -> Process: BA Engine quy đổi MMBtu & tính % Loss (Lớp 2) -> Output: Báo cáo thất thoát, hiển thị chỉ số E_Contract (HĐ), E_Actual (Thực tế), Penalty (\$) & cảnh báo Commercial Loss Alert (Lớp 3) |
 ---
 
 # PHÁC THẢO GIAO DIỆN - MÀN HÌNH TỔNG QUAN VẬN HÀNH TRẠM 
