@@ -258,7 +258,7 @@ Sử dụng công cụ PivotTable tổng hợp 1.000 dòng dữ liệu thô đ�
 
 ![PivotTable Summary Report](images/bao-cao-pivottable-excel.png)
 
-**Ghi chú dữ liệu thực nghiệm:** Toàn bộ tập dữ liệu thô 1.000 bản ghi SCADA cùng mô hình tính toán tự động và bảng PivotTable đối soát chi tiết được lưu trữ tại [📊 Xem trực tuyến Bảng dữ liệu đối soát 1.000 dòng trên Google Sheets](https://docs.google.com/spreadsheets/d/1IgNEy0sI7H7MF5clLOGeE50nCUTV1fVj/edit?usp=sharing)
+**Ghi chú dữ liệu thực nghiệm:** Toàn bộ tập dữ liệu thô 1.000 bản ghi SCADA cùng mô hình tính toán tự động và bảng PivotTable đối soát chi tiết được lưu trữ tại [📊 Xem trực tuyến Bảng dữ liệu đối soát 1.000 dòng trên Google Sheets]https://docs.google.com/spreadsheets/d/1IgNEy0sI7H7MF5clLOGeE5OnCUtV1fVj/edit?usp=sharing&ouid=113510696998884710636&rtpof=true&sd=true
 ---
 
 # TỰ ĐỘNG HÓA QUERY BẰNG SQL ENGINE
