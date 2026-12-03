@@ -1,6 +1,6 @@
 # BUSINESS ANALYSIS PORTFOLIO
 ## LNG Regasification Terminal: Operational Monitoring, Safety Warning & Commercial Loss Optimization System
-### Hệ thống Giám sát Vận hành, Cảnh báo An toàn & Tối ưu Hao hụt Thương mại Trạm Khí Hóa hơi LNG
+### Hệ thống Giám sát vận hành, Cảnh báo an toàn & Tối ưu hao hụt thương mại trạm tái hoá khí LNG (Mô hình giả định)
 
 **Doanh nghiệp Mục tiêu:** Công ty TNHH Lọc hóa dầu Nghi Sơn (NSRP) - Phòng Thương mại & Vận hành
 
